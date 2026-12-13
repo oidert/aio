@@ -342,11 +342,6 @@
         "credentials": {}
       },
       {
-        "id": "stremio_nntp",
-        "enabled": false,
-        "credentials": {}
-      },
-      {
         "id": "nzbdav",
         "enabled": false,
         "credentials": {}
